@@ -1,3 +1,5 @@
+> **⚠️ Archived legacy fork:** This repository has been moved to a standalone repository at [chkr1011/esphome_gree_ac](https://github.com/chkr1011/esphome_gree_ac). All active development continues there.
+
 # ESPHome Gree AC Component
 
 **⚠️ WARNING: USE AT YOUR OWN RISK! ⚠️**
